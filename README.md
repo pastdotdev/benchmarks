@@ -12,6 +12,16 @@ would make to add memory to your own product.
 | [`beam/`](beam) | [BEAM](https://arxiv.org/abs/2510.27246), long-conversation memory at 100K, 500K, 1M and 10M tokens |
 | [`dolphin/`](dolphin) | [DolphinBench](https://github.com/mem0ai/dolphinbench), Mem0's agent-memory benchmark: 600 tests over three users' histories, graded on the agent's app calls |
 
+Each benchmark has one home on GitHub:
+
+| Benchmark | Repository | Headline result of past.dev |
+|---|---|---|
+| BEAM | [`beam/`](beam) in this repository | 90.02% over 2,000 questions, all four splits |
+| DolphinBench | [pastdotdev/dolphinbench-results](https://github.com/pastdotdev/dolphinbench-results) | 520 of 600 tasks with its own agent, 490 of 600 on Hermes Agent |
+
+The `dolphin/` folder stays here so that old links still work. New DolphinBench updates go to
+[pastdotdev/dolphinbench-results](https://github.com/pastdotdev/dolphinbench-results).
+
 ## Check the numbers without an account
 
 `verify.py` recomputes every BEAM score and the summary from the saved judge verdicts. It calls no
