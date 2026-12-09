@@ -1,5 +1,9 @@
 # DolphinBench on past.dev
 
+> **NOTE:** This folder now has its own repository,
+> [pastdotdev/dolphinbench-results](https://github.com/pastdotdev/dolphinbench-results). The files
+> below stay here so that old links still work. New updates go to that repository.
+
 [DolphinBench](https://github.com/mem0ai/dolphinbench) is Mem0's benchmark of agent memory. It has
 three simulated users, each with about 500,000 tokens of dated history, and 600 tests (200 per
 user) in which an agent acts for the user through simulated apps such as email, calendar, chat,
